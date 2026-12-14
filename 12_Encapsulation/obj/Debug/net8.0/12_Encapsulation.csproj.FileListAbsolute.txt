@@ -1,0 +1,14 @@
+C:\Users\unnamed\Downloads\csharp-basics\12_Encapsulation\bin\Debug\net8.0\12_Encapsulation.exe
+C:\Users\unnamed\Downloads\csharp-basics\12_Encapsulation\bin\Debug\net8.0\12_Encapsulation.deps.json
+C:\Users\unnamed\Downloads\csharp-basics\12_Encapsulation\bin\Debug\net8.0\12_Encapsulation.runtimeconfig.json
+C:\Users\unnamed\Downloads\csharp-basics\12_Encapsulation\bin\Debug\net8.0\12_Encapsulation.dll
+C:\Users\unnamed\Downloads\csharp-basics\12_Encapsulation\bin\Debug\net8.0\12_Encapsulation.pdb
+C:\Users\unnamed\Downloads\csharp-basics\12_Encapsulation\obj\Debug\net8.0\12_Encapsulation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\unnamed\Downloads\csharp-basics\12_Encapsulation\obj\Debug\net8.0\12_Encapsulation.AssemblyInfoInputs.cache
+C:\Users\unnamed\Downloads\csharp-basics\12_Encapsulation\obj\Debug\net8.0\12_Encapsulation.AssemblyInfo.cs
+C:\Users\unnamed\Downloads\csharp-basics\12_Encapsulation\obj\Debug\net8.0\12_Encapsulation.csproj.CoreCompileInputs.cache
+C:\Users\unnamed\Downloads\csharp-basics\12_Encapsulation\obj\Debug\net8.0\12_Encapsulation.dll
+C:\Users\unnamed\Downloads\csharp-basics\12_Encapsulation\obj\Debug\net8.0\refint\12_Encapsulation.dll
+C:\Users\unnamed\Downloads\csharp-basics\12_Encapsulation\obj\Debug\net8.0\12_Encapsulation.pdb
+C:\Users\unnamed\Downloads\csharp-basics\12_Encapsulation\obj\Debug\net8.0\12_Encapsulation.genruntimeconfig.cache
+C:\Users\unnamed\Downloads\csharp-basics\12_Encapsulation\obj\Debug\net8.0\ref\12_Encapsulation.dll

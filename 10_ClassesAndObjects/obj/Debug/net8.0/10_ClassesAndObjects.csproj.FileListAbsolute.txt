@@ -1,0 +1,14 @@
+C:\Users\unnamed\Downloads\csharp-basics\10_ClassesAndObjects\bin\Debug\net8.0\10_ClassesAndObjects.exe
+C:\Users\unnamed\Downloads\csharp-basics\10_ClassesAndObjects\bin\Debug\net8.0\10_ClassesAndObjects.deps.json
+C:\Users\unnamed\Downloads\csharp-basics\10_ClassesAndObjects\bin\Debug\net8.0\10_ClassesAndObjects.runtimeconfig.json
+C:\Users\unnamed\Downloads\csharp-basics\10_ClassesAndObjects\bin\Debug\net8.0\10_ClassesAndObjects.dll
+C:\Users\unnamed\Downloads\csharp-basics\10_ClassesAndObjects\bin\Debug\net8.0\10_ClassesAndObjects.pdb
+C:\Users\unnamed\Downloads\csharp-basics\10_ClassesAndObjects\obj\Debug\net8.0\10_ClassesAndObjects.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\unnamed\Downloads\csharp-basics\10_ClassesAndObjects\obj\Debug\net8.0\10_ClassesAndObjects.AssemblyInfoInputs.cache
+C:\Users\unnamed\Downloads\csharp-basics\10_ClassesAndObjects\obj\Debug\net8.0\10_ClassesAndObjects.AssemblyInfo.cs
+C:\Users\unnamed\Downloads\csharp-basics\10_ClassesAndObjects\obj\Debug\net8.0\10_ClassesAndObjects.csproj.CoreCompileInputs.cache
+C:\Users\unnamed\Downloads\csharp-basics\10_ClassesAndObjects\obj\Debug\net8.0\10_ClassesAndObjects.dll
+C:\Users\unnamed\Downloads\csharp-basics\10_ClassesAndObjects\obj\Debug\net8.0\refint\10_ClassesAndObjects.dll
+C:\Users\unnamed\Downloads\csharp-basics\10_ClassesAndObjects\obj\Debug\net8.0\10_ClassesAndObjects.pdb
+C:\Users\unnamed\Downloads\csharp-basics\10_ClassesAndObjects\obj\Debug\net8.0\10_ClassesAndObjects.genruntimeconfig.cache
+C:\Users\unnamed\Downloads\csharp-basics\10_ClassesAndObjects\obj\Debug\net8.0\ref\10_ClassesAndObjects.dll

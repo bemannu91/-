@@ -1,0 +1,14 @@
+C:\Users\unnamed\Downloads\csharp-basics\15_AbstractClasses\bin\Debug\net8.0\15_AbstractClasses.exe
+C:\Users\unnamed\Downloads\csharp-basics\15_AbstractClasses\bin\Debug\net8.0\15_AbstractClasses.deps.json
+C:\Users\unnamed\Downloads\csharp-basics\15_AbstractClasses\bin\Debug\net8.0\15_AbstractClasses.runtimeconfig.json
+C:\Users\unnamed\Downloads\csharp-basics\15_AbstractClasses\bin\Debug\net8.0\15_AbstractClasses.dll
+C:\Users\unnamed\Downloads\csharp-basics\15_AbstractClasses\bin\Debug\net8.0\15_AbstractClasses.pdb
+C:\Users\unnamed\Downloads\csharp-basics\15_AbstractClasses\obj\Debug\net8.0\15_AbstractClasses.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\unnamed\Downloads\csharp-basics\15_AbstractClasses\obj\Debug\net8.0\15_AbstractClasses.AssemblyInfoInputs.cache
+C:\Users\unnamed\Downloads\csharp-basics\15_AbstractClasses\obj\Debug\net8.0\15_AbstractClasses.AssemblyInfo.cs
+C:\Users\unnamed\Downloads\csharp-basics\15_AbstractClasses\obj\Debug\net8.0\15_AbstractClasses.csproj.CoreCompileInputs.cache
+C:\Users\unnamed\Downloads\csharp-basics\15_AbstractClasses\obj\Debug\net8.0\15_AbstractClasses.dll
+C:\Users\unnamed\Downloads\csharp-basics\15_AbstractClasses\obj\Debug\net8.0\refint\15_AbstractClasses.dll
+C:\Users\unnamed\Downloads\csharp-basics\15_AbstractClasses\obj\Debug\net8.0\15_AbstractClasses.pdb
+C:\Users\unnamed\Downloads\csharp-basics\15_AbstractClasses\obj\Debug\net8.0\15_AbstractClasses.genruntimeconfig.cache
+C:\Users\unnamed\Downloads\csharp-basics\15_AbstractClasses\obj\Debug\net8.0\ref\15_AbstractClasses.dll

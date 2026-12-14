@@ -1,0 +1,14 @@
+C:\Users\unnamed\Downloads\csharp-basics\14_Polymorphism\bin\Debug\net8.0\14_Polymorphism.exe
+C:\Users\unnamed\Downloads\csharp-basics\14_Polymorphism\bin\Debug\net8.0\14_Polymorphism.deps.json
+C:\Users\unnamed\Downloads\csharp-basics\14_Polymorphism\bin\Debug\net8.0\14_Polymorphism.runtimeconfig.json
+C:\Users\unnamed\Downloads\csharp-basics\14_Polymorphism\bin\Debug\net8.0\14_Polymorphism.dll
+C:\Users\unnamed\Downloads\csharp-basics\14_Polymorphism\bin\Debug\net8.0\14_Polymorphism.pdb
+C:\Users\unnamed\Downloads\csharp-basics\14_Polymorphism\obj\Debug\net8.0\14_Polymorphism.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\unnamed\Downloads\csharp-basics\14_Polymorphism\obj\Debug\net8.0\14_Polymorphism.AssemblyInfoInputs.cache
+C:\Users\unnamed\Downloads\csharp-basics\14_Polymorphism\obj\Debug\net8.0\14_Polymorphism.AssemblyInfo.cs
+C:\Users\unnamed\Downloads\csharp-basics\14_Polymorphism\obj\Debug\net8.0\14_Polymorphism.csproj.CoreCompileInputs.cache
+C:\Users\unnamed\Downloads\csharp-basics\14_Polymorphism\obj\Debug\net8.0\14_Polymorphism.dll
+C:\Users\unnamed\Downloads\csharp-basics\14_Polymorphism\obj\Debug\net8.0\refint\14_Polymorphism.dll
+C:\Users\unnamed\Downloads\csharp-basics\14_Polymorphism\obj\Debug\net8.0\14_Polymorphism.pdb
+C:\Users\unnamed\Downloads\csharp-basics\14_Polymorphism\obj\Debug\net8.0\14_Polymorphism.genruntimeconfig.cache
+C:\Users\unnamed\Downloads\csharp-basics\14_Polymorphism\obj\Debug\net8.0\ref\14_Polymorphism.dll

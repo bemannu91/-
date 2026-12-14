@@ -1,0 +1,14 @@
+C:\Users\unnamed\Downloads\csharp-basics\11_Constructors\bin\Debug\net8.0\11_Constructors.exe
+C:\Users\unnamed\Downloads\csharp-basics\11_Constructors\bin\Debug\net8.0\11_Constructors.deps.json
+C:\Users\unnamed\Downloads\csharp-basics\11_Constructors\bin\Debug\net8.0\11_Constructors.runtimeconfig.json
+C:\Users\unnamed\Downloads\csharp-basics\11_Constructors\bin\Debug\net8.0\11_Constructors.dll
+C:\Users\unnamed\Downloads\csharp-basics\11_Constructors\bin\Debug\net8.0\11_Constructors.pdb
+C:\Users\unnamed\Downloads\csharp-basics\11_Constructors\obj\Debug\net8.0\11_Constructors.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\unnamed\Downloads\csharp-basics\11_Constructors\obj\Debug\net8.0\11_Constructors.AssemblyInfoInputs.cache
+C:\Users\unnamed\Downloads\csharp-basics\11_Constructors\obj\Debug\net8.0\11_Constructors.AssemblyInfo.cs
+C:\Users\unnamed\Downloads\csharp-basics\11_Constructors\obj\Debug\net8.0\11_Constructors.csproj.CoreCompileInputs.cache
+C:\Users\unnamed\Downloads\csharp-basics\11_Constructors\obj\Debug\net8.0\11_Constructors.dll
+C:\Users\unnamed\Downloads\csharp-basics\11_Constructors\obj\Debug\net8.0\refint\11_Constructors.dll
+C:\Users\unnamed\Downloads\csharp-basics\11_Constructors\obj\Debug\net8.0\11_Constructors.pdb
+C:\Users\unnamed\Downloads\csharp-basics\11_Constructors\obj\Debug\net8.0\11_Constructors.genruntimeconfig.cache
+C:\Users\unnamed\Downloads\csharp-basics\11_Constructors\obj\Debug\net8.0\ref\11_Constructors.dll

@@ -1,0 +1,14 @@
+C:\Users\unnamed\Downloads\csharp-basics\20_Exceptions\bin\Debug\net8.0\20_Exceptions.exe
+C:\Users\unnamed\Downloads\csharp-basics\20_Exceptions\bin\Debug\net8.0\20_Exceptions.deps.json
+C:\Users\unnamed\Downloads\csharp-basics\20_Exceptions\bin\Debug\net8.0\20_Exceptions.runtimeconfig.json
+C:\Users\unnamed\Downloads\csharp-basics\20_Exceptions\bin\Debug\net8.0\20_Exceptions.dll
+C:\Users\unnamed\Downloads\csharp-basics\20_Exceptions\bin\Debug\net8.0\20_Exceptions.pdb
+C:\Users\unnamed\Downloads\csharp-basics\20_Exceptions\obj\Debug\net8.0\20_Exceptions.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\unnamed\Downloads\csharp-basics\20_Exceptions\obj\Debug\net8.0\20_Exceptions.AssemblyInfoInputs.cache
+C:\Users\unnamed\Downloads\csharp-basics\20_Exceptions\obj\Debug\net8.0\20_Exceptions.AssemblyInfo.cs
+C:\Users\unnamed\Downloads\csharp-basics\20_Exceptions\obj\Debug\net8.0\20_Exceptions.csproj.CoreCompileInputs.cache
+C:\Users\unnamed\Downloads\csharp-basics\20_Exceptions\obj\Debug\net8.0\20_Exceptions.dll
+C:\Users\unnamed\Downloads\csharp-basics\20_Exceptions\obj\Debug\net8.0\refint\20_Exceptions.dll
+C:\Users\unnamed\Downloads\csharp-basics\20_Exceptions\obj\Debug\net8.0\20_Exceptions.pdb
+C:\Users\unnamed\Downloads\csharp-basics\20_Exceptions\obj\Debug\net8.0\20_Exceptions.genruntimeconfig.cache
+C:\Users\unnamed\Downloads\csharp-basics\20_Exceptions\obj\Debug\net8.0\ref\20_Exceptions.dll

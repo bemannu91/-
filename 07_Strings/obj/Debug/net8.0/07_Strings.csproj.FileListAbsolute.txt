@@ -1,0 +1,14 @@
+C:\Users\unnamed\Downloads\csharp-basics\07_Strings\bin\Debug\net8.0\07_Strings.exe
+C:\Users\unnamed\Downloads\csharp-basics\07_Strings\bin\Debug\net8.0\07_Strings.deps.json
+C:\Users\unnamed\Downloads\csharp-basics\07_Strings\bin\Debug\net8.0\07_Strings.runtimeconfig.json
+C:\Users\unnamed\Downloads\csharp-basics\07_Strings\bin\Debug\net8.0\07_Strings.dll
+C:\Users\unnamed\Downloads\csharp-basics\07_Strings\bin\Debug\net8.0\07_Strings.pdb
+C:\Users\unnamed\Downloads\csharp-basics\07_Strings\obj\Debug\net8.0\07_Strings.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\unnamed\Downloads\csharp-basics\07_Strings\obj\Debug\net8.0\07_Strings.AssemblyInfoInputs.cache
+C:\Users\unnamed\Downloads\csharp-basics\07_Strings\obj\Debug\net8.0\07_Strings.AssemblyInfo.cs
+C:\Users\unnamed\Downloads\csharp-basics\07_Strings\obj\Debug\net8.0\07_Strings.csproj.CoreCompileInputs.cache
+C:\Users\unnamed\Downloads\csharp-basics\07_Strings\obj\Debug\net8.0\07_Strings.dll
+C:\Users\unnamed\Downloads\csharp-basics\07_Strings\obj\Debug\net8.0\refint\07_Strings.dll
+C:\Users\unnamed\Downloads\csharp-basics\07_Strings\obj\Debug\net8.0\07_Strings.pdb
+C:\Users\unnamed\Downloads\csharp-basics\07_Strings\obj\Debug\net8.0\07_Strings.genruntimeconfig.cache
+C:\Users\unnamed\Downloads\csharp-basics\07_Strings\obj\Debug\net8.0\ref\07_Strings.dll

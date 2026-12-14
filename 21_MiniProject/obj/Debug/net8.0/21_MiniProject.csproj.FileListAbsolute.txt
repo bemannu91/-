@@ -1,0 +1,14 @@
+C:\Users\unnamed\Downloads\csharp-basics\21_MiniProject\bin\Debug\net8.0\21_MiniProject.exe
+C:\Users\unnamed\Downloads\csharp-basics\21_MiniProject\bin\Debug\net8.0\21_MiniProject.deps.json
+C:\Users\unnamed\Downloads\csharp-basics\21_MiniProject\bin\Debug\net8.0\21_MiniProject.runtimeconfig.json
+C:\Users\unnamed\Downloads\csharp-basics\21_MiniProject\bin\Debug\net8.0\21_MiniProject.dll
+C:\Users\unnamed\Downloads\csharp-basics\21_MiniProject\bin\Debug\net8.0\21_MiniProject.pdb
+C:\Users\unnamed\Downloads\csharp-basics\21_MiniProject\obj\Debug\net8.0\21_MiniProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\unnamed\Downloads\csharp-basics\21_MiniProject\obj\Debug\net8.0\21_MiniProject.AssemblyInfoInputs.cache
+C:\Users\unnamed\Downloads\csharp-basics\21_MiniProject\obj\Debug\net8.0\21_MiniProject.AssemblyInfo.cs
+C:\Users\unnamed\Downloads\csharp-basics\21_MiniProject\obj\Debug\net8.0\21_MiniProject.csproj.CoreCompileInputs.cache
+C:\Users\unnamed\Downloads\csharp-basics\21_MiniProject\obj\Debug\net8.0\21_MiniProject.dll
+C:\Users\unnamed\Downloads\csharp-basics\21_MiniProject\obj\Debug\net8.0\refint\21_MiniProject.dll
+C:\Users\unnamed\Downloads\csharp-basics\21_MiniProject\obj\Debug\net8.0\21_MiniProject.pdb
+C:\Users\unnamed\Downloads\csharp-basics\21_MiniProject\obj\Debug\net8.0\21_MiniProject.genruntimeconfig.cache
+C:\Users\unnamed\Downloads\csharp-basics\21_MiniProject\obj\Debug\net8.0\ref\21_MiniProject.dll

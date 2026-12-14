@@ -1,0 +1,14 @@
+C:\Users\unnamed\Downloads\csharp-basics\01_Variables\bin\Debug\net8.0\01_Variables.exe
+C:\Users\unnamed\Downloads\csharp-basics\01_Variables\bin\Debug\net8.0\01_Variables.deps.json
+C:\Users\unnamed\Downloads\csharp-basics\01_Variables\bin\Debug\net8.0\01_Variables.runtimeconfig.json
+C:\Users\unnamed\Downloads\csharp-basics\01_Variables\bin\Debug\net8.0\01_Variables.dll
+C:\Users\unnamed\Downloads\csharp-basics\01_Variables\bin\Debug\net8.0\01_Variables.pdb
+C:\Users\unnamed\Downloads\csharp-basics\01_Variables\obj\Debug\net8.0\01_Variables.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\unnamed\Downloads\csharp-basics\01_Variables\obj\Debug\net8.0\01_Variables.AssemblyInfoInputs.cache
+C:\Users\unnamed\Downloads\csharp-basics\01_Variables\obj\Debug\net8.0\01_Variables.AssemblyInfo.cs
+C:\Users\unnamed\Downloads\csharp-basics\01_Variables\obj\Debug\net8.0\01_Variables.csproj.CoreCompileInputs.cache
+C:\Users\unnamed\Downloads\csharp-basics\01_Variables\obj\Debug\net8.0\01_Variables.dll
+C:\Users\unnamed\Downloads\csharp-basics\01_Variables\obj\Debug\net8.0\refint\01_Variables.dll
+C:\Users\unnamed\Downloads\csharp-basics\01_Variables\obj\Debug\net8.0\01_Variables.pdb
+C:\Users\unnamed\Downloads\csharp-basics\01_Variables\obj\Debug\net8.0\01_Variables.genruntimeconfig.cache
+C:\Users\unnamed\Downloads\csharp-basics\01_Variables\obj\Debug\net8.0\ref\01_Variables.dll

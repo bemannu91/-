@@ -1,0 +1,14 @@
+C:\Users\unnamed\Downloads\csharp-basics\05_Loops\bin\Debug\net8.0\05_Loops.exe
+C:\Users\unnamed\Downloads\csharp-basics\05_Loops\bin\Debug\net8.0\05_Loops.deps.json
+C:\Users\unnamed\Downloads\csharp-basics\05_Loops\bin\Debug\net8.0\05_Loops.runtimeconfig.json
+C:\Users\unnamed\Downloads\csharp-basics\05_Loops\bin\Debug\net8.0\05_Loops.dll
+C:\Users\unnamed\Downloads\csharp-basics\05_Loops\bin\Debug\net8.0\05_Loops.pdb
+C:\Users\unnamed\Downloads\csharp-basics\05_Loops\obj\Debug\net8.0\05_Loops.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\unnamed\Downloads\csharp-basics\05_Loops\obj\Debug\net8.0\05_Loops.AssemblyInfoInputs.cache
+C:\Users\unnamed\Downloads\csharp-basics\05_Loops\obj\Debug\net8.0\05_Loops.AssemblyInfo.cs
+C:\Users\unnamed\Downloads\csharp-basics\05_Loops\obj\Debug\net8.0\05_Loops.csproj.CoreCompileInputs.cache
+C:\Users\unnamed\Downloads\csharp-basics\05_Loops\obj\Debug\net8.0\05_Loops.dll
+C:\Users\unnamed\Downloads\csharp-basics\05_Loops\obj\Debug\net8.0\refint\05_Loops.dll
+C:\Users\unnamed\Downloads\csharp-basics\05_Loops\obj\Debug\net8.0\05_Loops.pdb
+C:\Users\unnamed\Downloads\csharp-basics\05_Loops\obj\Debug\net8.0\05_Loops.genruntimeconfig.cache
+C:\Users\unnamed\Downloads\csharp-basics\05_Loops\obj\Debug\net8.0\ref\05_Loops.dll

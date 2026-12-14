@@ -1,0 +1,14 @@
+C:\Users\unnamed\Downloads\csharp-basics\04_Conditions\bin\Debug\net8.0\04_Conditions.exe
+C:\Users\unnamed\Downloads\csharp-basics\04_Conditions\bin\Debug\net8.0\04_Conditions.deps.json
+C:\Users\unnamed\Downloads\csharp-basics\04_Conditions\bin\Debug\net8.0\04_Conditions.runtimeconfig.json
+C:\Users\unnamed\Downloads\csharp-basics\04_Conditions\bin\Debug\net8.0\04_Conditions.dll
+C:\Users\unnamed\Downloads\csharp-basics\04_Conditions\bin\Debug\net8.0\04_Conditions.pdb
+C:\Users\unnamed\Downloads\csharp-basics\04_Conditions\obj\Debug\net8.0\04_Conditions.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\unnamed\Downloads\csharp-basics\04_Conditions\obj\Debug\net8.0\04_Conditions.AssemblyInfoInputs.cache
+C:\Users\unnamed\Downloads\csharp-basics\04_Conditions\obj\Debug\net8.0\04_Conditions.AssemblyInfo.cs
+C:\Users\unnamed\Downloads\csharp-basics\04_Conditions\obj\Debug\net8.0\04_Conditions.csproj.CoreCompileInputs.cache
+C:\Users\unnamed\Downloads\csharp-basics\04_Conditions\obj\Debug\net8.0\04_Conditions.dll
+C:\Users\unnamed\Downloads\csharp-basics\04_Conditions\obj\Debug\net8.0\refint\04_Conditions.dll
+C:\Users\unnamed\Downloads\csharp-basics\04_Conditions\obj\Debug\net8.0\04_Conditions.pdb
+C:\Users\unnamed\Downloads\csharp-basics\04_Conditions\obj\Debug\net8.0\04_Conditions.genruntimeconfig.cache
+C:\Users\unnamed\Downloads\csharp-basics\04_Conditions\obj\Debug\net8.0\ref\04_Conditions.dll

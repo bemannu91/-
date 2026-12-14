@@ -1,0 +1,14 @@
+C:\Users\unnamed\Downloads\csharp-basics\16_Interfaces\bin\Debug\net8.0\16_Interfaces.exe
+C:\Users\unnamed\Downloads\csharp-basics\16_Interfaces\bin\Debug\net8.0\16_Interfaces.deps.json
+C:\Users\unnamed\Downloads\csharp-basics\16_Interfaces\bin\Debug\net8.0\16_Interfaces.runtimeconfig.json
+C:\Users\unnamed\Downloads\csharp-basics\16_Interfaces\bin\Debug\net8.0\16_Interfaces.dll
+C:\Users\unnamed\Downloads\csharp-basics\16_Interfaces\bin\Debug\net8.0\16_Interfaces.pdb
+C:\Users\unnamed\Downloads\csharp-basics\16_Interfaces\obj\Debug\net8.0\16_Interfaces.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\unnamed\Downloads\csharp-basics\16_Interfaces\obj\Debug\net8.0\16_Interfaces.AssemblyInfoInputs.cache
+C:\Users\unnamed\Downloads\csharp-basics\16_Interfaces\obj\Debug\net8.0\16_Interfaces.AssemblyInfo.cs
+C:\Users\unnamed\Downloads\csharp-basics\16_Interfaces\obj\Debug\net8.0\16_Interfaces.csproj.CoreCompileInputs.cache
+C:\Users\unnamed\Downloads\csharp-basics\16_Interfaces\obj\Debug\net8.0\16_Interfaces.dll
+C:\Users\unnamed\Downloads\csharp-basics\16_Interfaces\obj\Debug\net8.0\refint\16_Interfaces.dll
+C:\Users\unnamed\Downloads\csharp-basics\16_Interfaces\obj\Debug\net8.0\16_Interfaces.pdb
+C:\Users\unnamed\Downloads\csharp-basics\16_Interfaces\obj\Debug\net8.0\16_Interfaces.genruntimeconfig.cache
+C:\Users\unnamed\Downloads\csharp-basics\16_Interfaces\obj\Debug\net8.0\ref\16_Interfaces.dll

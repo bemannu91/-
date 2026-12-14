@@ -1,0 +1,14 @@
+C:\Users\unnamed\Downloads\csharp-basics\09_Recursion\bin\Debug\net8.0\09_Recursion.exe
+C:\Users\unnamed\Downloads\csharp-basics\09_Recursion\bin\Debug\net8.0\09_Recursion.deps.json
+C:\Users\unnamed\Downloads\csharp-basics\09_Recursion\bin\Debug\net8.0\09_Recursion.runtimeconfig.json
+C:\Users\unnamed\Downloads\csharp-basics\09_Recursion\bin\Debug\net8.0\09_Recursion.dll
+C:\Users\unnamed\Downloads\csharp-basics\09_Recursion\bin\Debug\net8.0\09_Recursion.pdb
+C:\Users\unnamed\Downloads\csharp-basics\09_Recursion\obj\Debug\net8.0\09_Recursion.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\unnamed\Downloads\csharp-basics\09_Recursion\obj\Debug\net8.0\09_Recursion.AssemblyInfoInputs.cache
+C:\Users\unnamed\Downloads\csharp-basics\09_Recursion\obj\Debug\net8.0\09_Recursion.AssemblyInfo.cs
+C:\Users\unnamed\Downloads\csharp-basics\09_Recursion\obj\Debug\net8.0\09_Recursion.csproj.CoreCompileInputs.cache
+C:\Users\unnamed\Downloads\csharp-basics\09_Recursion\obj\Debug\net8.0\09_Recursion.dll
+C:\Users\unnamed\Downloads\csharp-basics\09_Recursion\obj\Debug\net8.0\refint\09_Recursion.dll
+C:\Users\unnamed\Downloads\csharp-basics\09_Recursion\obj\Debug\net8.0\09_Recursion.pdb
+C:\Users\unnamed\Downloads\csharp-basics\09_Recursion\obj\Debug\net8.0\09_Recursion.genruntimeconfig.cache
+C:\Users\unnamed\Downloads\csharp-basics\09_Recursion\obj\Debug\net8.0\ref\09_Recursion.dll

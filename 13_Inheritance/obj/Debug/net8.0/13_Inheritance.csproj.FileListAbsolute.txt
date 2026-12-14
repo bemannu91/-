@@ -1,0 +1,14 @@
+C:\Users\unnamed\Downloads\csharp-basics\13_Inheritance\bin\Debug\net8.0\13_Inheritance.exe
+C:\Users\unnamed\Downloads\csharp-basics\13_Inheritance\bin\Debug\net8.0\13_Inheritance.deps.json
+C:\Users\unnamed\Downloads\csharp-basics\13_Inheritance\bin\Debug\net8.0\13_Inheritance.runtimeconfig.json
+C:\Users\unnamed\Downloads\csharp-basics\13_Inheritance\bin\Debug\net8.0\13_Inheritance.dll
+C:\Users\unnamed\Downloads\csharp-basics\13_Inheritance\bin\Debug\net8.0\13_Inheritance.pdb
+C:\Users\unnamed\Downloads\csharp-basics\13_Inheritance\obj\Debug\net8.0\13_Inheritance.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\unnamed\Downloads\csharp-basics\13_Inheritance\obj\Debug\net8.0\13_Inheritance.AssemblyInfoInputs.cache
+C:\Users\unnamed\Downloads\csharp-basics\13_Inheritance\obj\Debug\net8.0\13_Inheritance.AssemblyInfo.cs
+C:\Users\unnamed\Downloads\csharp-basics\13_Inheritance\obj\Debug\net8.0\13_Inheritance.csproj.CoreCompileInputs.cache
+C:\Users\unnamed\Downloads\csharp-basics\13_Inheritance\obj\Debug\net8.0\13_Inheritance.dll
+C:\Users\unnamed\Downloads\csharp-basics\13_Inheritance\obj\Debug\net8.0\refint\13_Inheritance.dll
+C:\Users\unnamed\Downloads\csharp-basics\13_Inheritance\obj\Debug\net8.0\13_Inheritance.pdb
+C:\Users\unnamed\Downloads\csharp-basics\13_Inheritance\obj\Debug\net8.0\13_Inheritance.genruntimeconfig.cache
+C:\Users\unnamed\Downloads\csharp-basics\13_Inheritance\obj\Debug\net8.0\ref\13_Inheritance.dll

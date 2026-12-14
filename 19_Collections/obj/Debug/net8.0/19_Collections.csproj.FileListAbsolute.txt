@@ -1,0 +1,14 @@
+C:\Users\unnamed\Downloads\csharp-basics\19_Collections\bin\Debug\net8.0\19_Collections.exe
+C:\Users\unnamed\Downloads\csharp-basics\19_Collections\bin\Debug\net8.0\19_Collections.deps.json
+C:\Users\unnamed\Downloads\csharp-basics\19_Collections\bin\Debug\net8.0\19_Collections.runtimeconfig.json
+C:\Users\unnamed\Downloads\csharp-basics\19_Collections\bin\Debug\net8.0\19_Collections.dll
+C:\Users\unnamed\Downloads\csharp-basics\19_Collections\bin\Debug\net8.0\19_Collections.pdb
+C:\Users\unnamed\Downloads\csharp-basics\19_Collections\obj\Debug\net8.0\19_Collections.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\unnamed\Downloads\csharp-basics\19_Collections\obj\Debug\net8.0\19_Collections.AssemblyInfoInputs.cache
+C:\Users\unnamed\Downloads\csharp-basics\19_Collections\obj\Debug\net8.0\19_Collections.AssemblyInfo.cs
+C:\Users\unnamed\Downloads\csharp-basics\19_Collections\obj\Debug\net8.0\19_Collections.csproj.CoreCompileInputs.cache
+C:\Users\unnamed\Downloads\csharp-basics\19_Collections\obj\Debug\net8.0\19_Collections.dll
+C:\Users\unnamed\Downloads\csharp-basics\19_Collections\obj\Debug\net8.0\refint\19_Collections.dll
+C:\Users\unnamed\Downloads\csharp-basics\19_Collections\obj\Debug\net8.0\19_Collections.pdb
+C:\Users\unnamed\Downloads\csharp-basics\19_Collections\obj\Debug\net8.0\19_Collections.genruntimeconfig.cache
+C:\Users\unnamed\Downloads\csharp-basics\19_Collections\obj\Debug\net8.0\ref\19_Collections.dll

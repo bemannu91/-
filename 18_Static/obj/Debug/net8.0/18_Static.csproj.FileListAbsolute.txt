@@ -1,0 +1,14 @@
+C:\Users\unnamed\Downloads\csharp-basics\18_Static\bin\Debug\net8.0\18_Static.exe
+C:\Users\unnamed\Downloads\csharp-basics\18_Static\bin\Debug\net8.0\18_Static.deps.json
+C:\Users\unnamed\Downloads\csharp-basics\18_Static\bin\Debug\net8.0\18_Static.runtimeconfig.json
+C:\Users\unnamed\Downloads\csharp-basics\18_Static\bin\Debug\net8.0\18_Static.dll
+C:\Users\unnamed\Downloads\csharp-basics\18_Static\bin\Debug\net8.0\18_Static.pdb
+C:\Users\unnamed\Downloads\csharp-basics\18_Static\obj\Debug\net8.0\18_Static.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\unnamed\Downloads\csharp-basics\18_Static\obj\Debug\net8.0\18_Static.AssemblyInfoInputs.cache
+C:\Users\unnamed\Downloads\csharp-basics\18_Static\obj\Debug\net8.0\18_Static.AssemblyInfo.cs
+C:\Users\unnamed\Downloads\csharp-basics\18_Static\obj\Debug\net8.0\18_Static.csproj.CoreCompileInputs.cache
+C:\Users\unnamed\Downloads\csharp-basics\18_Static\obj\Debug\net8.0\18_Static.dll
+C:\Users\unnamed\Downloads\csharp-basics\18_Static\obj\Debug\net8.0\refint\18_Static.dll
+C:\Users\unnamed\Downloads\csharp-basics\18_Static\obj\Debug\net8.0\18_Static.pdb
+C:\Users\unnamed\Downloads\csharp-basics\18_Static\obj\Debug\net8.0\18_Static.genruntimeconfig.cache
+C:\Users\unnamed\Downloads\csharp-basics\18_Static\obj\Debug\net8.0\ref\18_Static.dll
